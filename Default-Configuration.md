@@ -1,4 +1,5 @@
-{
+{* 
+
    tokens: {
       // Main Token (ex: Nz...)
       main: '',
