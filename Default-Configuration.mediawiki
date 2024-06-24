@@ -144,6 +144,3 @@
    // Whether to log all console messages to file (true/false)
    log: true
 }
-***
-
-***
