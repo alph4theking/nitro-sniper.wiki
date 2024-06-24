@@ -1,10 +1,7 @@
-{* 
-
+{
    tokens: {
       // Main Token (ex: Nz...)
       main: '',
-***
-
       // Alt Tokens (ex: Nz...)
       alts: [
          '',
@@ -147,6 +144,4 @@
    // Whether to log all console messages to file (true/false)
    log: true
 }
-***
-
 ***
